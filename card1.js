@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const correo = document.getElementById('correo').value;
 
         // Construir mensaje para WhatsApp
-        const numeroWhatsapp = "584242104172";
+        const numeroWhatsapp = "584128201516";
         const textoWP = `*¡Hola Nintai!* 👋%0AHe realizado el pago para mi inscripción.%0A%0A☕ *Curso Elegido:* ${cursoNombre}%0A👤 *Nombre y Apellido:* ${nombre}%0A🪪 *Cédula:* ${cedula}%0A📱 *Teléfono:* ${telefono}%0A📧 *Correo:* ${correo}%0A%0A💳 *Método de Pago:* ${metodoSeleccionado}%0A💰 *Monto Pagado:* ${montoFinalText}%0A🧾 *Referencia:* ${referencia}%0A%0A¡Quedo atento/a a su confirmación!`;
 
         const url = `https://api.whatsapp.com/send?phone=${numeroWhatsapp}&text=${textoWP}`;
