@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Básico de Barismo | Nintai Coffe & Co</title>
+    <link rel="stylesheet" href="card1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><img src="images/Diseño sin título (19).png" alt="">NINTAI</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#inicio">Inicio</a></li>
+            <li><a href="index.html#cursos">Cursos</a></li>
+            <li><a href="index.html#nosotros">Nosotros</a></li>
+            <li><a href="index.html#contacto" class="btn-primary">Contáctanos</a></li>
+        </ul>
+    </nav>
+
+    <main class="course-detail-section">
+        <div class="course-container">
+            <div class="course-image">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80" alt="Curso Básico de Barismo - Extracción de Espresso">
+            </div>
+            <div class="course-info-detail">
+                <span class="badge">Curso Intensivo</span>
+                <h1>Fundamentos del Barismo: Extracción y Calibración</h1>
+                <p class="course-description">
+                    Domina la ciencia detrás de la taza perfecta. Este programa presencial intensivo está diseñado para introducirte en los protocolos estandarizados del café de especialidad. Aprenderás la correcta calibración del molino, manejo de variables de extracción (dosis, rendimiento y tiempo), texturización de la leche y el mantenimiento de la maquinaria profesional. Da el primer paso hacia la excelencia y desarrolla un perfil de taza óptimo.
+                </p>
+                
+                <ul class="course-features">
+                    <li><i class="fas fa-clock"></i> <strong>Duración:</strong> 2 Días (Intensivo)</li>
+                    <li><i class="fas fa-calendar-alt"></i> <strong>Horarios disponibles:</strong> Lunes a Viernes de 10:00 am a 5:00 pm</li>
+                    <li><i class="fas fa-certificate"></i> <strong>Certificación:</strong> Otorgamos certificado de culminación</li>
+                    <li><i class="fas fa-chalkboard-teacher"></i> <strong>Modalidad:</strong> 100% Presencial</li>
+                </ul>
+
+                <div class="price-action">
+                    <h2>$80 USD</h2>
+                    <button class="btn-primary" id="btn-interesa">¡Me interesa!</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            
+            <div id="step-1" class="form-step active">
+                <h3>Registro de Participante</h3>
+                <p>Por favor, completa tus datos para iniciar la inscripción.</p>
+                <form id="user-form">
+                    <input type="text" id="nombre" placeholder="Nombre y Apellido" required>
+                    <input type="text" id="cedula" placeholder="Cédula de Identidad" required>
+                    <input type="tel" id="telefono" placeholder="Número de Teléfono" required>
+                    <input type="email" id="correo" placeholder="Correo Electrónico" required>
+                    <button type="button" class="btn-primary form-btn" id="btn-siguiente">Siguiente <i class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+
+            <div id="step-2" class="form-step" style="display: none;">
+                <h3>Método de Pago</h3>
+                <p>Selecciona tu método de preferencia.</p>
+                
+                <div class="payment-methods">
+                    <div class="pay-card" data-method="Transferencia">
+                        <i class="fas fa-university"></i> Transferencia
+                    </div>
+                    <div class="pay-card" data-method="Pago movil">
+                        <i class="fas fa-mobile-alt"></i> Pago Móvil
+                    </div>
+                    <div class="pay-card" data-method="Zelle">
+                        <i class="fab fa-cc-stripe"></i> Zelle
+                    </div>
+                    <div class="pay-card" data-method="Zinli">
+                        <i class="fas fa-wallet"></i> Zinli
+                    </div>
+                    <div class="pay-card" data-method="Binance">
+                        <i class="fab fa-btc"></i> Binance
+                    </div>
+                    <div class="pay-card" data-method="Paypal">
+                        <i class="fab fa-paypal"></i> PayPal
+                    </div>
+                </div>
+
+                <div id="payment-details" class="payment-details" style="display: none;">
+                    <div class="bank-info" id="bank-info"></div>
+                    <div class="price-display">Total a pagar: <strong id="total-price"></strong></div>
+                    
+                    <input type="text" id="referencia" placeholder="Número de Referencia del Pago" required>
+                    
+                    <div class="modal-buttons">
+                        <button type="button" class="btn-outline" id="btn-volver">Volver</button>
+                        <button type="button" class="btn-primary" id="btn-enviar">Confirmar y Enviar <i class="fab fa-whatsapp"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="card1.js"></script>
+</body>
+</html>

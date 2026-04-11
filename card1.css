@@ -1,0 +1,696 @@
+/* Variables y Reseteo */
+:root {
+    --primary-color: #5D4037; /* Marrón café */
+    --secondary-color: #D7CCC8; /* Crema */
+    --accent-color: #8D6E63;
+    --text-dark: #3e2723;
+    --text-light: #ffffff;
+    --bg-light: #f5f5f5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+/* Navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: rgba(255, 255, 255, 0.95);
+    position: fixed;
+    width: 100%;
+    height: 10px;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    letter-spacing: -1px;
+}
+
+.navbar img {
+    height: 40px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--text-light) !important;
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-color);
+}
+
+/* Slider / Hero Section */
+.hero-slider {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.slider-container {
+    display: flex;
+    width: 500%; /* 5 imágenes = 500% */
+    height: 100%;
+    transition: transform 0.8s ease-in-out;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.slide-content {
+    color: var(--text-light);
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.slide-content h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.slide-content p {
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.slider-controls {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.dot {
+    width: 15px;
+    height: 15px;
+    background-color: rgba(255,255,255,0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dot.active {
+    background-color: var(--text-light);
+}
+
+/* Sección de Cursos */
+.courses-section {
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    color: #666;
+    margin-bottom: 3rem;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 1.5rem;
+    text-align: left;
+}
+
+.card-info h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.card-info p {
+    color: #555;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.btn-outline:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+/* Sección Nosotros */
+.about-section {
+    display: flex;
+    align-items: center;
+    padding: 5rem 5%;
+    background-color: var(--secondary-color);
+    gap: 3rem;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.about-content p {
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.features {
+    list-style: none;
+}
+
+.features li {
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.features i {
+    color: var(--primary-color);
+    margin-right: 10px;
+    font-size: 25px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+    background-color: #f5f5f5;
+    color: var(--text-light);
+    padding: 4rem 5% 1rem;
+}
+
+
+/* Efecto flotante para la imagen */
+footer img {
+    width: 180px;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+    display: block;
+    /* Aplicamos la animación: nombre, duración, suavizado, bucle infinito */
+    animation: float 4s ease-in-out infinite;
+    /* Sombra suave que acompaña el movimiento (opcional) */
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+}
+
+/* Definición de la animación */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px); /* Sube 15 píxeles */
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+
+
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.footer-col h3, .footer-col h4 {
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+
+.footer-col p {
+    margin-bottom: 0.8rem;
+    color: #000000;
+}
+
+.footer-col i {
+    margin-right: 10px;
+    
+}
+
+.social-links a {
+    color: #000000;
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: background 0.3s;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background: var(--primary-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 1.5rem;
+    color: #888;
+}
+
+/* --- Añadir justo antes de Responsividad --- */
+.menu-toggle {
+    display: none;
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        /* Se oculta arriba: su altura negativa + altura de la navbar */
+        top: -400px; 
+        left: 0;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.98);
+        flex-direction: column;
+        align-items: center;
+        padding: 2rem 0;
+        /* Transición suave y moderna */
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); 
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        z-index: -1; /* Para que quede por debajo del logo al bajar */
+        opacity: 0;
+        pointer-events: none; /* Evita clics accidentales cuando está oculto */
+    }
+
+    .nav-links.active {
+        top: 100%; /* Se posiciona justo debajo de la navbar */
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .nav-links li {
+        margin: 1rem 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Ajustes de secciones y tipografía para móviles */
+    .slide-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .slide-content p {
+        font-size: 1.2rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .courses-section, .about-section {
+        padding: 3rem 5%;
+    }
+
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .features li {
+        text-align: left;
+    }
+
+    footer {
+        text-align: center;
+    }
+    
+    .footer-col i {
+        margin-right: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .slide-content h1 {
+        font-size: 2rem;
+    }
+
+}
+
+
+/* --- Estilos para la Página de Detalles del Curso --- */
+.course-detail-section {
+    padding: 8rem 5% 4rem; /* Padding superior extra para no chocar con el nav fijo */
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-light);
+}
+
+.course-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    gap: 2rem;
+}
+
+.course-image {
+    flex: 1;
+}
+
+.course-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.course-info-detail {
+    flex: 1;
+    padding: 3rem;
+}
+
+.badge {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.course-info-detail h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.course-description {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    text-align: justify;
+}
+
+.course-features {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.course-features li {
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.course-features i {
+    color: var(--accent-color);
+    margin-right: 10px;
+    width: 20px;
+}
+
+.price-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+
+.price-action h2 {
+    font-size: 2.5rem;
+    color: var(--text-dark);
+}
+
+/* --- Estilos del Modal --- */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 2000; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0,0,0,0.6); 
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 2.5rem;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    animation: modalFadeIn 0.3s ease-out forwards;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.close-modal:hover { color: var(--primary-color); }
+
+.form-step h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.form-step p {
+    color: #666;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+#user-form input, .payment-details input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+#user-form input:focus, .payment-details input:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+.form-btn {
+    width: 100%;
+    margin-top: 1rem;
+    cursor: pointer;
+    font-size: 1.1rem;
+    border: none;
+}
+
+/* Tarjetas de Pago */
+.payment-methods {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.pay-card {
+    border: 2px solid #eee;
+    border-radius: 8px;
+    padding: 15px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    color: #555;
+}
+
+.pay-card i {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 8px;
+    color: var(--accent-color);
+}
+
+.pay-card:hover {
+    border-color: var(--accent-color);
+    background-color: #fafafa;
+}
+
+.pay-card.active {
+    border-color: var(--primary-color);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.payment-details {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    margin-bottom: 1rem;
+}
+
+.bank-info {
+    font-size: 0.9rem;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.price-display {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-dark);
+}
+
+.price-display strong {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.modal-buttons button {
+    flex: 1;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Responsividad extra para la tarjeta del curso */
+@media (max-width: 768px) {
+    .course-container {
+        flex-direction: column;
+    }
+    .course-info-detail {
+        padding: 2rem;
+    }
+    .course-info-detail h1 {
+        font-size: 2rem;
+    }
+    .price-action {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    .price-action button {
+        width: 100%;
+    }
+}

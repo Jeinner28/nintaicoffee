@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nintai Coffe & Co | Academia de Barismo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><img src="images/Diseño sin título (19).png" alt="">NINTAI</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#cursos">Cursos</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto" class="btn-primary">Contáctanos</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="hero-slider">
+        <div class="slider-container" id="slider">
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Domina el Arte del Café</h1>
+                    <p>Fórmate como barista profesional con nuestros expertos.</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Técnicas de Extracción</h1>
+                    <p>Aprende los secretos detrás del espresso perfecto.</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Arte Latte</h1>
+                    <p>Lleva tus creaciones al siguiente nivel visual.</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1610889556528-9a770e32642f?auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Métodos de Filtrado</h1>
+                    <p>V60, Chemex, Aeropress y mucho más.</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <h1>Catación y Tueste</h1>
+                    <p>Desarrolla tu paladar y conoce el origen del grano.</p>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+        </div>
+    </header>
+
+    <section id="cursos" class="courses-section">
+        <h2 class="section-title">Nuestros Cursos</h2>
+        <p class="section-subtitle">Elige el camino ideal para tu formación cafetera</p>
+        
+        <div class="cards-container">
+            <div class="card">
+                <img src="/images/Lady-making-coffe-Nintai.png" alt="Barismo Básico">
+                <div class="card-info">
+                    <h3>Barismo Básico</h3>
+                    <p>Iníciate en el mundo del café. Conoce la maquinaria, calibración del molino y la preparación del espresso clásico.</p>
+                    <a href="card1.html" class="btn-outline">Ver más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="cursos" class="courses-section">
+
+        <h2 class="section-title">Duel & Tournament</h2>
+        <p class="section-subtitle">Demuestra que eres un gran barísta y gana increíble premios!</p>
+        
+        <div class="cards-container">
+            <div class="card">
+                <img src="images/COMPETENCIA.png" alt="Barismo Básico">
+                <div class="card-info">
+                    <h3>Barismo Básico</h3>
+                    <p>Iníciate en el mundo del café. Conoce la maquinaria, calibración del molino y la preparación del espresso clásico.</p>
+                    <a href="#" class="btn-outline">Ver más</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <section id="nosotros" class="about-section">
+        <div class="about-content">
+            <h2>¿Por qué elegir Nintai?</h2>
+            <p>En Nintai no solo enseñamos a hacer café; formamos profesionales apasionados. Nuestras instalaciones cuentan con maquinaria de última generación y granos de especialidad para garantizar una experiencia de aprendizaje inmersiva.</p>
+            <ul class="features">
+                <li><i class="fas fa-certificate"></i> Certificación Internacional</li>
+                <li><i class="fas fa-users"></i> Grupos Reducidos (Máx. 6 personas)</li>
+                <li><i class="fas fa-coffee"></i> Prácticas 100% Reales</li>
+            </ul>
+        </div>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1525648199074-cee30ba79a4a?auto=format&fit=crop&w=800&q=80" alt="Instalaciones nimtai">
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="footer-container">
+            <div class="footer-col">
+                <img src="images/Diseño sin título (19).png" alt="">
+                <p>La academia donde nacen los verdaderos artistas del café.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Por el quinto coño, Caracas, Venezuela</p>
+                <p><i class="fas fa-phone"></i> +58 412 820  1516</p>
+                <p><i class="fas fa-envelope"></i> hola@nintai.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/nintaicoffe/"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/kenji.nazareth"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@kenjirivas2?_r=1&_t=ZS-95PuFQjYG2O"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nintai Academia de Barismo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
